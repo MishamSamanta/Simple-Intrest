@@ -18,6 +18,7 @@ public class Simple_intrest {
             double simpleInterest = (principal * rate * time) / 100;
 
             System.out.println("The simple interest is: " + simpleInterest);
+            System.out.println("Hey their what's up");
         }
         
     }
